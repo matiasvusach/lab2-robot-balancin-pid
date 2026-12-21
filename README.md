@@ -16,7 +16,7 @@ Robot balancín a escala de dos ruedas coaxiales (Ø 34 mm) con chasis modular i
 
 - `simulacion/`: Modelo no lineal en Simulink (`SB_bloques.slx`) y script de parámetros físicos y ganancias (`SB.m`).
 - `cad_3d/`: Archivos `.stl` de las piezas del chasis modular, soportes de motor, mordazas de electrónica y portasensor flotante.
-- `electronica/`: Diagrama de conexiones lógicas y de potencia (`conexiones_balancin.html`).
+- `electronica/`: [Diagrama de conexiones del robot](electronica/diagrama%20de%20conexiones.png).
 - `firmware/`: Código fuente del ESP32 comentado y organizado.
 - `app_android/`: Proyecto editable (`.aia`) e instalador (`.apk`) de la aplicación móvil Android.
 
